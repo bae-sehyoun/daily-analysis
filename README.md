@@ -1,0 +1,24 @@
+# ⚾ daily-analysis
+
+야구 좋아하는 데이터분석 취준생의 **1일 1분석** 코드 저장소입니다.
+금융·스포츠 데이터를 하루에 하나씩 분석합니다.
+
+- 📊 분석 글 (Notion): https://shell-buffet-9e5.notion.site/43664d6a72a1810391b5efe0a0b68952
+- 📷 Instagram: [@want.choiup](https://www.instagram.com/want.choiup/)
+
+## 분석 목록
+
+| Day | 주제 | 도메인 | 기술 |
+|---|---|---|---|
+| [001](day001_paddack/) | 크리스 페덱, 우타자에게 체인지업을 더 던져야 할까? | ⚾ 야구 | Python · Pandas · 신뢰구간 |
+
+## 폴더 규칙
+
+```
+dayNNN_주제/
+├── README.md      질문 · 데이터 · 결과 · 한계
+├── *.py           분석 코드
+├── result.txt     실행 결과
+├── *.png          차트
+└── data/          원본 데이터 (저장소에는 올리지 않음, README에 받는 방법 기재)
+```
